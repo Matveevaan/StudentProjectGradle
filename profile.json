@@ -1,0 +1,13 @@
+{
+  "user": {
+    "name": "Frank",
+    "age": 27,
+    "active": true
+  },
+  "bio": "Java developer",
+  "skills": [
+    "Java",
+    "SQL",
+    "Git"
+  ]
+}
