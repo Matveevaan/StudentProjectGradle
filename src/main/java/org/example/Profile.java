@@ -1,4 +1,6 @@
-import java.util.List;
+package org.example;
+
+import  java.util.List;
 
 public class Profile {
     private User user;
